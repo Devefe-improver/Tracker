@@ -1,0 +1,6 @@
+{
+  "name": "Alışkanlık Takip",
+  "description": "Modern ve şık bir Alışkanlık Takip ve Bırakma Uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
